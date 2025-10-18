@@ -1,15 +1,10 @@
-package chikit
-
-/*
-使用示例 (Example Usage)
-
 package main
 
 import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/openmindw/chi-kit"
+	chikit "github.com/openmindw/chi-kit"
 )
 
 func main() {
@@ -32,7 +27,7 @@ func main() {
 
 	chikit.Post("/users", func(w http.ResponseWriter, r *http.Request) {
 		chikit.SendSuccess(w, map[string]interface{}{
-			"id": 1,
+			"id":   1,
 			"name": "张三",
 		})
 	})
@@ -49,7 +44,7 @@ func main() {
 		r.Get("/users/{id}", func(w http.ResponseWriter, r *http.Request) {
 			id := chikit.URLParam(r, "id")
 			chikit.SendSuccess(w, map[string]string{
-				"id": id,
+				"id":   id,
 				"name": "用户" + id,
 			})
 		})
@@ -78,7 +73,5 @@ func main() {
 	})
 
 	// 8. 启动服务器
-	chikit.Server(":8080", true) // true表示debug模式
+	chikit.Server(":8081", true) // true表示debug模式
 }
-
-*/

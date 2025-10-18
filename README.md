@@ -56,3 +56,10 @@ func main() {
 	chikit.Server(":8080")
 }
 ```
+
+For a complete runnable example, see the [example](./example) directory:
+
+```shell
+cd example
+go run main.go
+```
